@@ -1,0 +1,26 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    ViewBag.Title = "Alunos Pedro Fonseca";
+}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+</head>
+<body>
+    <h1>
+        Informações do Professor
+    </h1>
+
+    <h2>@ViewBag.nota</h2>
+    <h3>@ViewData["Escola"]</h3>
+    <p>Professor: @ViewData["nome"] @ViewData["sobrenome"]</p>
+    <p>Materia que esse Professor é apito a encinar: @ViewData["Materia"]</p>
+    <p>@ViewBag.nho</p>
+</body>
+</html>
+
